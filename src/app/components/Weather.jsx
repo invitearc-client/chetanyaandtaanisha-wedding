@@ -4,7 +4,7 @@ export default function Weather() {
   return (
     <section
       id="weather"
-      className="w-full scroll-mt-6 px-0 md:px-10 flex flex-col items-center gap-16 mt-10"
+      className="w-full scroll-mt-6 px-0 md:px-10 flex flex-col items-center gap-16 mt-1"
     >
       <div className="w-full px-5 py-10 md:px-12 md:py-12 text-center">
         {/* Weather Heading */}
@@ -26,14 +26,14 @@ export default function Weather() {
 
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-8 max-w-3xl mx-auto mt-8">
           {[
-            {
-              day: "Monday",
-              date: "01",
-              month: "FEB 2027",
-              temp: "26°C",
-              weather: "10°",
-              icon: "/assets/sun1.webp",
-            },
+            // {
+            //   day: "Monday",
+            //   date: "01",
+            //   month: "FEB 2027",
+            //   temp: "26°C",
+            //   weather: "10°",
+            //   icon: "/assets/sun1.webp",
+            // },
             {
               day: "Tuesday",
               date: "02",
@@ -42,18 +42,18 @@ export default function Weather() {
               weather: "10°",
               icon: "/assets/sun2.webp",
             },
-            {
-              day: "Wednesday",
-              date: "03",
-              month: "FEB 2027",
-              temp: "26°C",
-              weather: "10°",
-              icon: "/assets/sun2.webp",
-            },
+            // {
+            //   day: "Wednesday",
+            //   date: "03",
+            //   month: "FEB 2027",
+            //   temp: "26°C",
+            //   weather: "10°",
+            //   icon: "/assets/sun2.webp",
+            // },
           ].map((item, index) => (
             <div
               key={index}
-              className="flex flex-col items-center justify-center text-[#775A19] w-[calc(30%-1rem)] md:w-[calc(20%-1.5rem)]"
+              className="flex flex-col items-center justify-center text-[#775A19] w-[calc(40%-1rem)] md:w-[calc(20%-1.5rem)]"
             >
               <p className="text-[10px] md:text-[14px] tracking-[3px]">
                 {item.day}

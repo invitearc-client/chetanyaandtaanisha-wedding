@@ -7,10 +7,9 @@ const cover = "/assets/wardrobe_n.webp";
 const images = [
   "/assets/wardrobe1.webp",
   // "/assets/wardrobe2.webp",
-  "/assets/wardrobe4.webp",
-  "/assets/wardrobe3.webp",
+  
   "/assets/wardrobe6.webp",
-  "/assets/wardrobe5.webp",
+
 ];
 
 const getMaxActive = (isDesktop) =>
@@ -192,7 +191,7 @@ export default function Wardrobe() {
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </button>
-            <div className="absolute bottom-1 left-0 right-0 flex justify-center pointer-events-none">
+            <div className="absolute -bottom-1 left-0 right-0 flex justify-center pointer-events-none">
               <span className="text-[#775A19] text-xs tracking-[3px] font-medium animate-pulse">
                 ← SWIPE TO EXPLORE →
               </span>
