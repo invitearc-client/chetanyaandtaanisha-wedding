@@ -4,7 +4,7 @@ const items = [
   { label: "ITINERARY", href: "#itinerary", icon: "itinerary" },
   { label: "WARDROBE", href: "#wardrobe", icon: "wardrobe" },
   // { label: "PHOTOS", href: "#photos", icon: "photos" },
-   { label: "RSVP", href: "#rsvp", icon: "rsvp" },
+   // { label: "RSVP", href: "#rsvp", icon: "rsvp" },
   { label: "WEATHER", href: "#weather", icon: "weather" },
 ];
 
